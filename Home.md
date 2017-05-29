@@ -9,4 +9,4 @@ For some motivation on installing this, look at the "Sample Reports" wiki page.
 For more details on usage, look at the "Usage" wiki page.
 
 
-![](https://raw.githubusercontent.com/dgmckenna/InvestingCSVtoPivotReports/master/WikiFiles/InvestingCSVtoPivotReport_Overview_.png)
+![](https://github.com/dgmckenna/InvestingCSVtoPivotReports/raw/master/WikiFiles/InvestingCSVtoPivotReports_Overview.png)
